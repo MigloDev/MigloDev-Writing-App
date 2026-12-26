@@ -14,7 +14,7 @@ En el que me centrare de primeras es el que mas se como no, llevo el siguiente p
 #include <stdio.h>
 
 int main() {
- print("Programa simple de escritura - MigloDev 2026  \n /ADVERTENCIA SOLO PUEDES ESCRIBIR, EL RESTO DE \n FUNCIONES SE IRAN AÑADIENDO CON EL TIEMPO/\n"
+ print("Programa simple de escritura - MigloDev 2026  \n /ADVERTENCIA SOLO PUEDES ESCRIBIR Y BORRAR, EL RESTO DE \n FUNCIONES SE IRAN AÑADIENDO CON EL TIEMPO/\n"
  while (getchar() != EOF) {
  caracter = getchar();
  }
