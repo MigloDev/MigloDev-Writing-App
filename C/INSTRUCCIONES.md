@@ -3,10 +3,10 @@
 La aplicacion que construire en C es algo mas cercano a un nano propio 
 que una aplicacion real los objetivos para cumplir esta tarea con
 precision seran los siguientes:
--[x]Conseguir Borrar y escribir.
--[]Conseguir un cursor. 
--[]Conseguir leer y modificar archivos.
--[]Otras adiciones
+-Conseguir Borrar y escribir.
+-Conseguir un cursor. 
+-Conseguir leer y modificar archivos.
+-Otras adiciones
 
 # Escribir y borrar.
 De momento lo he conseguido con un bucle simple que espera por siempre
