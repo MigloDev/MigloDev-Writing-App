@@ -1,9 +1,11 @@
 # Programa Simple de Escritura (PSE by Miglo)
 
 La aplicacion que construire en C es algo mas cercano a un nano propio 
-que una aplicacion real los objetivos para cumplir esta tarea con
-precision seran los siguientes:
+que una aplicacion real, muy probablemente usare de la IA para saber que programas
+usar y asi, mas no, para programar, su unica contribucion es a aprender. Los objetivos
+para cumplir construir con precision la aplicacion seran los siguientes:
 - Conseguir Borrar y escribir.
+- Guardar archivos.
 - Conseguir un cursor.
 - Conseguir leer y modificar archivos.
 - Otras adiciones
@@ -11,14 +13,26 @@ precision seran los siguientes:
 # Escribir y borrar.
 De momento lo he conseguido con un bucle simple que espera por siempre
 una letra con `getchar()` . Con total seguridad tendre que cambiar esto
-de cara a futuro pero de momento así sirve.
-- Hecho(De momento)-
+de cara a futuro pero de momento así sirve. He pensado en una lista enlazada que siempre
+escucha el input lo guarda en una variable y luego lo vuelve a destruir si así lo quiere
+el usuario. Cancelo y retiro lo dicho, este sistema no es compatible con el cursor, debo buscar otras vias.
+Acabo de encontrar con la ayuda del la ia un sistema llamado [gap buffer](https://en.wikipedia.org/wiki/Gap_buffer)
+al parecer se trata de tener un buffer largusimo y dividirlo entre dos, que es un buffer, es como un almacenador del todo,
+en memoria, continuare para ver si consigo tambien algo.
+- En progreso
+
+#Guardar archivos
+No se como lo conseguiria, pero imagino que la libreria <stdio.h> ya tiene una cosa para guardar, tendria que investigarlo, si es asi preferiria esperar
+a entender como construyo la interfaz simple con Ncurses y finalmente agregar un boton para guardar.
 
 # Cursor
-Place holder
+No se como lo conseguiria todavia, imagino que en <Ncurses> o <studio.h> habra una opcion para programarlo, de todas maneras. Dado lo aprendido, un cursor lo 
+podria crear gracias a un array, que detecte si estas usando las flechitas y que segun la posicion en la que estes agregue informacion al array de un buffer.
+- En progreso
 
 # Leer y Modificar
-Place Holder
+Antes de conseguir este objetivo necesito saber guardar archivos, a pesar de poder continuar con otro, preferiria esperar a tener esta funcion, de momento se queda
+ultimo o penultimo en la lista de prioridades.
 
 # Otras adiciones
 He pensado en agretar una interfaz mas facil de usar que con nano.
