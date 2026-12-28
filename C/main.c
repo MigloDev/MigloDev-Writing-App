@@ -19,13 +19,18 @@ int main()
      cursor_x += 1; //lo mueve
   } else if (key == KEY_LEFT && cursor_x > 0) { //mira si se plesiona la flecha izquierda y mira si la posicion del cursor es valida
    cursor_x -= 1; //lo mueve
+  } else if ((key == KEY_BACKSPACE || key == 127) && cursor_x > 0) { //mira si se presiona backspace
+      cursor_x -= 1; //devuelve el cursor un lugar atras
+      buffer_x[cursor_x] = '\0' ; //borra poniendo un caracter nulo
   } else if (key >= 32 && key <= 126) { //mira si se presiona cualquier tecla en el rango legal de escitura y las escribe
    buffer_x[cursor_x] = key; //declara la posicion del cursor en el buffer y escribe la letra
    cursor_x += 1; //mueve el cursor
-   clear();//borra lo anterior(o algo asi)
-   printw("%s", buffer_x); //no se aplicar lo que has dicho
-   refresh();//refresca el eco
   }
+   move(2, 0);
+   clrtobot();
+   printw("%s", buffer_x);
+   move(2, cursor_x); //mueve tambien el cursor visual de lugar
+   refresh();//refresca el eco
  }
   endwin();//saca la ventana
   return 0;
