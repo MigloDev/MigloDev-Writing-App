@@ -19,25 +19,27 @@ el usuario. Cancelo y retiro lo dicho, este sistema no es compatible con el curs
 Acabo de encontrar con la ayuda del la ia un sistema llamado [gap buffer](https://en.wikipedia.org/wiki/Gap_buffer)
 al parecer se trata de tener un buffer largusimo y dividirlo entre dos, que es un buffer, es como un almacenador del todo,
 en memoria, continuare para ver si consigo tambien algo.
-- En progreso
+Gap buffer conseguido completamente. Ya presentare problemas de haberlos aqui.
+- Hecho
 
-#Guardar archivos
+# Guardar archivos
 No se como lo conseguiria, pero imagino que la libreria <stdio.h> ya tiene una cosa para guardar, tendria que investigarlo, si es asi preferiria esperar
-a entender como construyo la interfaz simple con Ncurses y finalmente agregar un boton para guardar.
+a entender como construyo la interfaz simple con Ncurses y finalmente agregar un boton para guardar. Probablemente una vez construya la interfaz lo haga.
+- Pendiente.
 
 # Cursor
 No se como lo conseguiria todavia, imagino que en <Ncurses> o <studio.h> habra una opcion para programarlo, de todas maneras. Dado lo aprendido, un cursor lo 
-podria crear gracias a un array, que detecte si estas usando las flechitas y que segun la posicion en la que estes agregue informacion al array de un buffer.
-- En progreso
+podria crear gracias a un array, que detecte si estas usando las flechitas y que segun la posicion en la que estes agregue informacion al array de un buffer. Perfecto, 
+- Hecho
 
 # Leer y Modificar
 Antes de conseguir este objetivo necesito saber guardar archivos, a pesar de poder continuar con otro, preferiria esperar a tener esta funcion, de momento se queda
-ultimo o penultimo en la lista de prioridades.
+ultimo o penultimo en la lista de prioridades. De momento he pensado en la libreria Readline o otra, segun he esttrado investigando, de momento no se mucho mas. Necesito investigar.
+- Pendiente.
 
 # Otras adiciones
 He pensado en agretar una interfaz mas facil de usar que con nano.
 Entre esas adiciones modificar completamente el sistema de hacer cosas
 que me parece bastante simple a un entorno de escritura botones y un 
-slide bar y tambien señalar de errores de programas escritos en algún lenguaje,
- esto ya es opcional
-
+slide bar y tambien reconocer lenguajes de programacion. Dado lo que se ahora muy probablemente hare la interfaz con botones navegables a traves de ncurses y sera mi proximo objetivo.
+- Pendiente.
