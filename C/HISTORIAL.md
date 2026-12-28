@@ -29,8 +29,8 @@ a entender como construyo la interfaz simple con Ncurses y finalmente agregar un
 
 # Cursor
 No se como lo conseguiria todavia, imagino que en <Ncurses> o <studio.h> habra una opcion para programarlo, de todas maneras. Dado lo aprendido, un cursor lo 
-podria crear gracias a un array, que detecte si estas usando las flechitas y que segun la posicion en la que estes agregue informacion al array de un buffer. Perfecto, 
-- Hecho
+podria crear gracias a un array, que detecte si estas usando las flechitas y que segun la posicion en la que estes agregue informacion al array de un buffer. El cursor se mueva, y es justo lo que hice y funciona, lo marco en progreso porque ahora con el gap buffer esta que tiene un limite a la derecha.
+- En progreso
 
 # Leer y Modificar
 Antes de conseguir este objetivo necesito saber guardar archivos, a pesar de poder continuar con otro, preferiria esperar a tener esta funcion, de momento se queda
