@@ -1,7 +1,11 @@
 #include <ncurses.h>
 #define MINIMUM_BUFFER_SIZE 2048
 
-char buffer_x[MINIMUM_BUFFER_SIZE]; //declaro el tamaño del buffer horizontal(se quedara asi hasta que necesite cambiar entre lineas)
+typedef struct Buffer {
+    char buffer_x[MINIMUM_BUFFER_SIZE]; //declaro el tamaño del buffer horizontal(se quedara asi hasta que necesite cambiar entre lineas)
+    int buffer_y[MINIMUM_BUFFER_SIZE]; //Declaro la cantidad de lineas que maneja el editor(dejo esto aqui para mas tarde)
+} ;
+
 int cursor_x = 0; //declaro la posicion x del cursor(de momento se quedara asi hast que necesite tambien cambiar entre lineas)
 
 //De momento lo dejo en lineal simple y luego hago el proximo paso
@@ -32,6 +36,7 @@ int main()
    move(2, cursor_x); //mueve tambien el cursor visual de lugar
    refresh();//refresca el eco
  }
+
   endwin();//saca la ventana
   return 0;
 }
