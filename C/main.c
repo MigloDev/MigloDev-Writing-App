@@ -10,12 +10,13 @@ int cursor_x = 0; //declaro la posicion x del cursor(de momento se quedara asi h
 int main()
 {
  initscr(); //Iniciar ventana
+ set_escdelay(0);//hace que esc funcione directamente sin delay
  raw();//Esto permite que Ncurses reciba teclas sin la necesidad de presionar enter.
  noecho();//No se imprime instantaneamente cualquier caracter que presiones en pantalla
  keypad(stdscr, TRUE);//activa las flechas del teclado
  printw("Programa Simple de Escritura by MigloDev | version 0.0.1 \n            /SALIR CON ESC/\n");//prompt inicial del programa
  int key;
- while ((key = getch()) != 27) {  //inicio del bucle para el bucle del programa que lo hace hasta presionar esc(o 27 en ascii)
+ while ((key = getch()) != 27 && key != ERR) {  //inicio del bucle para el bucle del programa que lo hace hasta presionar esc(o 27 en ascii)
   if (key == KEY_RIGHT && gap_end < MINIMUM_BUFFER_SIZE - 1) { //mira si se presiona la flecha derecha y la posicion del cursor es valida
     buffer_x[cursor_x] = buffer_x[gap_end + 1];//pasamos la letra en cuestion a la derecha.
      cursor_x += 1; //lo mueve

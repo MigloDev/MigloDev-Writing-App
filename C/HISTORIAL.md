@@ -20,7 +20,8 @@ Acabo de encontrar con la ayuda del la ia un sistema llamado [gap buffer](https:
 al parecer se trata de tener un buffer largusimo y dividirlo entre dos, que es un buffer, es como un almacenador del todo,
 en memoria, continuare para ver si consigo tambien algo.
 Gap buffer conseguido completamente. Ya presentare problemas de haberlos aqui.
-- Hecho
+El proximo objetivo de esta seccion sera meter la multilinea y poder escribir entre ellas con felchitas enter, y demas cosas. No lo se hacer aun, me tocara investigar.
+- En proceso
 
 # Guardar archivos
 No se como lo conseguiria, pero imagino que la libreria <stdio.h> ya tiene una cosa para guardar, tendria que investigarlo, si es asi preferiria esperar
